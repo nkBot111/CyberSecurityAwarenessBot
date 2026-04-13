@@ -1,4 +1,5 @@
-﻿using System;
+using System;
+using System.Text;
 
 namespace CyberSecurityAwarenessBot
 {
@@ -6,6 +7,10 @@ namespace CyberSecurityAwarenessBot
     {
         static void Main(string[] args)
         {
+            // Enable UTF-8 encoding for emoji support
+            Console.OutputEncoding = Encoding.UTF8;
+            Console.InputEncoding = Encoding.UTF8;
+
             ChatBot bot = new ChatBot();
             bot.Start();
 
