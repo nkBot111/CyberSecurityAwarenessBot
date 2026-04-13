@@ -52,3 +52,5 @@ A screenshot of successful GitHub Actions workflow is included below.
 Nsovo Mthembi-ST10490502
 
 Project prepared for submission
+
+Project ready for final submission
