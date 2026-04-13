@@ -50,3 +50,5 @@ A screenshot of successful GitHub Actions workflow is included below.
 
 ## Author
 Nsovo Mthembi-ST10490502
+
+Project prepared for submission
