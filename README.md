@@ -46,7 +46,8 @@ The chatbot helps educate South African citizens about cybersecurity threats suc
 ## GitHub Actions CI
 A screenshot of successful GitHub Actions workflow is included below.
 
-(Insert screenshot here after CI runs)
+<img width="1911" height="706" alt="Screenshot 2026-04-13 230214" src="https://github.com/user-attachments/assets/8f57cf53-a2fd-4bab-8fe2-fa27b9ab41ba" />
+
 
 ## Author
 Nsovo Mthembi-ST10490502
