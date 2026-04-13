@@ -1,8 +1,4 @@
-<<<<<<< HEAD
-﻿using System;
-=======
 using System;
->>>>>>> f8ecb20e7f33b020e594ecdf17cb0d40d941bf04
 using System.Text;
 
 namespace CyberSecurityAwarenessBot
@@ -11,7 +7,7 @@ namespace CyberSecurityAwarenessBot
     {
         static void Main(string[] args)
         {
-            // Enable UTF-8 encoding for emoji support
+            // Enable UTF-8 encoding
             Console.OutputEncoding = Encoding.UTF8;
             Console.InputEncoding = Encoding.UTF8;
 
