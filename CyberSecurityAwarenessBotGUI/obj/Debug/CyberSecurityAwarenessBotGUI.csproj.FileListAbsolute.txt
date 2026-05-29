@@ -1,0 +1,10 @@
+C:\Users\Student\source\repos\CyberSecurityAwarenessBotGUI\CyberSecurityAwarenessBotGUI\bin\Debug\CyberSecurityAwarenessBotGUI.exe.config
+C:\Users\Student\source\repos\CyberSecurityAwarenessBotGUI\CyberSecurityAwarenessBotGUI\bin\Debug\CyberSecurityAwarenessBotGUI.exe
+C:\Users\Student\source\repos\CyberSecurityAwarenessBotGUI\CyberSecurityAwarenessBotGUI\bin\Debug\CyberSecurityAwarenessBotGUI.pdb
+C:\Users\Student\source\repos\CyberSecurityAwarenessBotGUI\CyberSecurityAwarenessBotGUI\obj\Debug\CyberSecurityAwarenessBotGUI.csproj.AssemblyReference.cache
+C:\Users\Student\source\repos\CyberSecurityAwarenessBotGUI\CyberSecurityAwarenessBotGUI\obj\Debug\CyberSecurityAwarenessBotGUI.Properties.Resources.resources
+C:\Users\Student\source\repos\CyberSecurityAwarenessBotGUI\CyberSecurityAwarenessBotGUI\obj\Debug\CyberSecurityAwarenessBotGUI.csproj.GenerateResource.cache
+C:\Users\Student\source\repos\CyberSecurityAwarenessBotGUI\CyberSecurityAwarenessBotGUI\obj\Debug\CyberSecurityAwarenessBotGUI.csproj.CoreCompileInputs.cache
+C:\Users\Student\source\repos\CyberSecurityAwarenessBotGUI\CyberSecurityAwarenessBotGUI\obj\Debug\CyberSecurityAwarenessBotGUI.exe
+C:\Users\Student\source\repos\CyberSecurityAwarenessBotGUI\CyberSecurityAwarenessBotGUI\obj\Debug\CyberSecurityAwarenessBotGUI.pdb
+C:\Users\Student\source\repos\CyberSecurityAwarenessBotGUI\CyberSecurityAwarenessBotGUI\obj\Debug\CyberSecurityAwarenessBotGUI.exe.config

@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36915.13 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CyberSecurityAwarenessBotGUI", "CyberSecurityAwarenessBotGUI\CyberSecurityAwarenessBotGUI.csproj", "{B38D7B4D-477F-4F18-867E-C1C5269E6633}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B38D7B4D-477F-4F18-867E-C1C5269E6633}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B38D7B4D-477F-4F18-867E-C1C5269E6633}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B38D7B4D-477F-4F18-867E-C1C5269E6633}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B38D7B4D-477F-4F18-867E-C1C5269E6633}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3F1A62F0-BACD-4FFD-A4BD-2B478A677176}
+	EndGlobalSection
+EndGlobal
