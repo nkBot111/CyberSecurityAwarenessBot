@@ -8,3 +8,4 @@ C:\Users\Student\source\repos\CyberSecurityAwarenessBotGUI\CyberSecurityAwarenes
 C:\Users\Student\source\repos\CyberSecurityAwarenessBotGUI\CyberSecurityAwarenessBotGUI\obj\Debug\CyberSecurityAwarenessBotGUI.exe
 C:\Users\Student\source\repos\CyberSecurityAwarenessBotGUI\CyberSecurityAwarenessBotGUI\obj\Debug\CyberSecurityAwarenessBotGUI.pdb
 C:\Users\Student\source\repos\CyberSecurityAwarenessBotGUI\CyberSecurityAwarenessBotGUI\obj\Debug\CyberSecurityAwarenessBotGUI.exe.config
+C:\Users\Student\source\repos\CyberSecurityAwarenessBotGUI\CyberSecurityAwarenessBotGUI\obj\Debug\CyberSecurityAwarenessBotGUI.MainForm.resources

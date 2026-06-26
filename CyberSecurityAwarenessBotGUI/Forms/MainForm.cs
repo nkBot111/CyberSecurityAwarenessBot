@@ -3,14 +3,34 @@ using System.Drawing;
 using System.IO;
 using System.Windows.Forms;
 using CyberSecurityAwarenessBotGUI.Services;
+using CyberSecurityAwarenessBotGUI.Models;
+using System.Collections.Generic;
 
 namespace CyberSecurityAwarenessBotGUI
 {
     public partial class MainForm : Form
     {
+
         private readonly ChatBotService _chatBotService;
         private readonly AudioService _audioService;
+        private readonly TaskService _taskService;
+        private readonly QuizService _quizService;
+        private readonly ActivityLogger _logger;
+        private readonly NLPProcessor _nlpProcessor;
+        private readonly SentimentAnalyzer _sentimentAnalyzer;
 
+        private ListBox lstTasks;
+
+        private UserProfile _user;
+        private Button btnAddTask;
+        private Button btnComplete;
+        private Button btnDelete;
+        private Button btnQuiz;
+        private Button btnActivity;
+
+        private List<QuizQuestion> quizQuestions;
+        private int quizIndex;
+        private int quizScore;
         private Label lblTitle;
         private TextBox txtAsciiArt;
         private RichTextBox rtbChat;
@@ -23,6 +43,14 @@ namespace CyberSecurityAwarenessBotGUI
 
             _chatBotService = new ChatBotService();
             _audioService = new AudioService();
+
+            _taskService = new TaskService();
+            _quizService = new QuizService();
+            _logger = new ActivityLogger();
+            _nlpProcessor = new NLPProcessor();
+            _sentimentAnalyzer = new SentimentAnalyzer();
+
+            _user = new UserProfile();
 
             BuildInterface();
         }
@@ -72,9 +100,13 @@ namespace CyberSecurityAwarenessBotGUI
             rtbChat.ForeColor = Color.Black;
             rtbChat.BorderStyle = BorderStyle.None;
             rtbChat.Location = new Point(20, 210);
-            rtbChat.Size = new Size(890, 320);
+            rtbChat.Size = new Size(660, 320);
             this.Controls.Add(rtbChat);
-
+            lstTasks = new ListBox();
+            lstTasks.Location = new Point(700, 210);
+            lstTasks.Size = new Size(210, 250);
+            lstTasks.Font = new Font("Segoe UI", 10);
+            this.Controls.Add(lstTasks);
             txtUserInput = new TextBox();
             txtUserInput.Font = new Font("Segoe UI", 12, FontStyle.Regular);
             txtUserInput.Location = new Point(20, 550);
@@ -155,6 +187,26 @@ namespace CyberSecurityAwarenessBotGUI
             {
                 txtAsciiArt.Text = "Cybersecurity Awareness Assistant\nStay Safe. Think Before You Click.";
             }
+        }
+
+        private void button6_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void listBox1_SelectedIndexChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void listBox1_SelectedIndexChanged_1(object sender, EventArgs e)
+        {
+
+        }
+
+        private void button3_Click(object sender, EventArgs e)
+        {
+
         }
     }
 }
